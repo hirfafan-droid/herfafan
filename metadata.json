@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Image to Orbiting Video AI",
+  "description": "Upload an image and this application will use AI to generate a realistic video with the camera slowly rotating around the subject.",
+  "requestFramePermissions": []
+}
